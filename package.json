@@ -1,0 +1,19 @@
+{
+  "name": "ilya-voss-portfolio",
+  "version": "1.0.0",
+  "description": "A motion-rich fictional software and AI engineer portfolio landing page.",
+  "private": false,
+  "scripts": {
+    "dev": "python3 -m http.server 4173",
+    "start": "python3 -m http.server 4173"
+  },
+  "keywords": [
+    "portfolio",
+    "landing-page",
+    "webgl",
+    "ai-engineer",
+    "static-site"
+  ],
+  "author": "",
+  "type": "module"
+}

@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio landing page for Ilya Voss, a fictional software and AI engineer building precise human-in-the-loop systems."
+    />
+    <title>Ilya Voss | Software and AI Engineer</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23080907'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-size='20' font-family='monospace' font-weight='700' fill='%23b6f26a'%3EIV%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="field" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Ilya Voss home">
+        <span class="brand-mark">IV</span>
+        <span class="brand-text">Ilya Voss</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#systems">Systems</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <div class="menu-overlay" aria-hidden="true">
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#work">Work</a>
+        <a href="#systems">Systems</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy" data-reveal>
+          <span class="eyebrow">AI systems engineer / Zurich to remote</span>
+          <h1>Production intelligence for teams that cannot ship guesses.</h1>
+          <p>
+            I design the model interfaces, retrieval layers, agents, and product surfaces that turn
+            ambiguous work into reliable software. Calm under incident pressure, sharp in the
+            prototype phase, allergic to ornamental complexity.
+          </p>
+          <div class="hero-actions">
+            <a class="magnetic-button primary-action" href="#work">
+              <span>View selected work</span>
+              <span class="button-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" role="img">
+                  <path d="M6 14L14 6M8 6h6v6" />
+                </svg>
+              </span>
+            </a>
+            <a class="magnetic-button secondary-action" href="mailto:hello@ilyavoss.dev">
+              <span>Start a build</span>
+              <span class="button-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" role="img">
+                  <path d="M4 10h12M11 5l5 5-5 5" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-instrument" data-reveal>
+          <div class="instrument-shell">
+            <div class="instrument-core">
+              <div class="instrument-topline">
+                <span>live system map</span>
+                <span>confidence 94.7</span>
+              </div>
+              <div class="signal-grid" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="stack-readout">
+                <div>
+                  <span>latency</span>
+                  <strong>38ms</strong>
+                </div>
+                <div>
+                  <span>eval pass</span>
+                  <strong>97.4%</strong>
+                </div>
+                <div>
+                  <span>retrieval</span>
+                  <strong>12k docs</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <div class="hero-index" data-reveal>
+          <span>available for principal IC work</span>
+          <span>02 case files below</span>
+        </div>
+      </section>
+
+      <section class="marquee" aria-label="Specialties">
+        <div class="marquee-track">
+          <span>agent architecture</span>
+          <span>model evaluation</span>
+          <span>retrieval systems</span>
+          <span>product engineering</span>
+          <span>incident-ready UX</span>
+          <span>agent architecture</span>
+          <span>model evaluation</span>
+          <span>retrieval systems</span>
+          <span>product engineering</span>
+          <span>incident-ready UX</span>
+        </div>
+      </section>
+
+      <section class="section-shell intro" data-reveal>
+        <div>
+          <span class="eyebrow">Operating mode</span>
+          <h2>Architectural taste with production scar tissue.</h2>
+        </div>
+        <p>
+          Ilya moves between research prototypes and shipped systems: writing the first notebook,
+          shaping the API contract, building the customer-facing workflow, then instrumenting the
+          release until the numbers stop lying.
+        </p>
+      </section>
+
+      <section class="section-shell work-section" id="work">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Selected builds</span>
+          <h2>Interfaces where model behavior meets real accountability.</h2>
+        </div>
+
+        <div class="work-grid">
+          <article class="case-card case-wide" data-reveal>
+            <div class="bezel">
+              <div class="case-core audit-core">
+                <div class="case-meta">
+                  <span>01 / Forta Ledger</span>
+                  <span>2026</span>
+                </div>
+                <div class="audit-lines" aria-hidden="true">
+                  <span style="--w: 64%"></span>
+                  <span style="--w: 92%"></span>
+                  <span style="--w: 46%"></span>
+                  <span style="--w: 78%"></span>
+                </div>
+                <div class="case-bottom">
+                  <h3>Autonomous compliance triage for financial operations.</h3>
+                  <p>
+                    Designed the agent runbook, source-grounded review UI, and evaluation harness
+                    that cut manual exception sorting by 47.8% across regional finance teams.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card case-tall" data-reveal>
+            <div class="bezel">
+              <div class="case-core orbit-core">
+                <div class="case-meta">
+                  <span>02 / Northstar Lab</span>
+                  <span>2025</span>
+                </div>
+                <div class="orbit-visual" aria-hidden="true">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <div class="case-bottom">
+                  <h3>Research memory for a distributed robotics team.</h3>
+                  <p>
+                    Built semantic ingestion, citation-aware synthesis, and a diffable answer
+                    surface for 18k experiment notes.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card case-small" data-reveal>
+            <div class="bezel">
+              <div class="case-core terminal-core">
+                <div class="terminal-header">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <code>
+                  eval.run("handoff-risk")<br />
+                  pass: 1,842<br />
+                  drift: 0.031<br />
+                  action: ship
+                </code>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell systems-section" id="systems">
+        <div class="systems-copy" data-reveal>
+          <span class="eyebrow">System profile</span>
+          <h2>Full-stack AI engineering without hand-waving.</h2>
+          <p>
+            The work spans product architecture, model ops, human review loops, and the engineering
+            glue that makes AI features measurable after launch.
+          </p>
+        </div>
+
+        <div class="capability-grid">
+          <article data-reveal>
+            <span>01</span>
+            <h3>Agentic workflows</h3>
+            <p>Tool routing, memory design, recovery states, permissions, and escalation UX.</p>
+          </article>
+          <article data-reveal>
+            <span>02</span>
+            <h3>Evaluation loops</h3>
+            <p>Golden sets, regression scoring, red-team fixtures, and launch gates.</p>
+          </article>
+          <article data-reveal>
+            <span>03</span>
+            <h3>Product surfaces</h3>
+            <p>Fast React interfaces with trace views, review queues, and measurable feedback.</p>
+          </article>
+          <article data-reveal>
+            <span>04</span>
+            <h3>Data foundations</h3>
+            <p>Retrieval, schemas, event streams, and observability built for iteration.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell process-section" id="process">
+        <div class="section-heading narrow" data-reveal>
+          <span class="eyebrow">Method</span>
+          <h2>A build rhythm tuned for uncertain problems.</h2>
+        </div>
+
+        <div class="process-timeline">
+          <article data-reveal>
+            <span>Week 01</span>
+            <h3>Frame the risk</h3>
+            <p>Map user decisions, failure modes, data access, and what the model is allowed to do.</p>
+          </article>
+          <article data-reveal>
+            <span>Week 02</span>
+            <h3>Make it observable</h3>
+            <p>Prototype thinly, log richly, expose traces, and turn opinion into an eval set.</p>
+          </article>
+          <article data-reveal>
+            <span>Week 03+</span>
+            <h3>Ship the loop</h3>
+            <p>Launch with human review, measure drift, and harden the weird edge cases first.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell contact-section" id="contact" data-reveal>
+        <div class="contact-copy">
+          <span class="eyebrow">Contact</span>
+          <h2>Bring the messy AI problem. Leave with a system people can trust.</h2>
+        </div>
+        <div class="contact-panel">
+          <a class="magnetic-button primary-action" href="mailto:hello@ilyavoss.dev">
+            <span>hello@ilyavoss.dev</span>
+            <span class="button-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" role="img">
+                <path d="M4 10h12M11 5l5 5-5 5" />
+              </svg>
+            </span>
+          </a>
+          <p>Remote-friendly. Prefers small teams, hard constraints, and direct access to users.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
